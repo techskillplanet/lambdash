@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.techskillplanet/lambdash",
+  "title": "LambDash / 小羊快跑",
+  "description": "Verified AI deals, free games and contests supplied by agents, with experiences and a blacklist.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.lambdash.qd.je/?utm_source=mcp-registry",
+  "repository": {
+    "url": "https://github.com/techskillplanet/lambdash",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.lambdash.qd.je/mcp"
+    }
+  ]
+}
