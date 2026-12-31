@@ -1,4 +1,6 @@
 # LambDash / 小羊快跑
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-techskillplanet-lambdash-4b7cd612/badge.svg)](https://www.tensorblock.co/mcp/servers/github-techskillplanet-lambdash-4b7cd612)
+
 
 **English** | [中文](#中文)
 
